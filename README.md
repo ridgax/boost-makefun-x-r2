@@ -4,10 +4,11 @@
 ![rank](https://make.fun/badge/boost-x-daily-20261213-2000/ridgax/boost-makefun-x-r2/rank.svg)
 ![reward](https://make.fun/badge/boost-x-daily-20261213-2000/ridgax/boost-makefun-x-r2/reward.svg)
 
-Entry for the [make.fun](https://make.fun) Boost X daily bounty.
+This repository is Davern's entry for the daily Boost X bounty on
+[make.fun](https://make.fun), submitted as @yy-aanti.
 
-Davern quote-posted four different @makefunai posts from @lucidraint,
-each with the round play code `makefun-delta-crown-dart`, and liked
-every original post. The four quote post URLs live in `POSTS.json`;
-`main.ts` validates that there are four distinct posts from the
-right account.
+From his X account @lucidraint he quote-posted four different
+@makefunai pool posts, wrote each quote in his own words with the
+round play code `makefun-delta-crown-dart`, and liked each original
+post. `POSTS.json` lists the four quote posts and `main.ts` checks
+the list holds four distinct posts from the right account.
