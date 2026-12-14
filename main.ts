@@ -39,7 +39,7 @@ function validatePosts(posts: string[]): void {
 function main(): void {
   const posts = loadPosts(new URL("./POSTS.json", import.meta.url).pathname);
   validatePosts(posts);
-  console.log(`Boosting @makefunai with ${posts.length} quote posts (${PLAY_CODE}):`);
+  console.log(`Round 2: boosting @makefunai with ${posts.length} quote posts (${PLAY_CODE}):`);
   for (const [index, url] of posts.entries()) {
     console.log(`${index + 1}. ${url}`);
   }
